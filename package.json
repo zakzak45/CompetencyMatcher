@@ -1,0 +1,14 @@
+{
+  "name": "competency-evidence-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototype of competency evidence matching from competency-matching-product-plan.md",
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node -e \"require('fs').rmSync('data/db.json',{force:true});console.log('Demo data reset on next start.')\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

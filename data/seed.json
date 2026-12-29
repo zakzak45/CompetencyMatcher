@@ -1,0 +1,348 @@
+{
+  "meta": {
+    "roleFamily": "Junior IT support",
+    "frameworkVersion": 1,
+    "note": "Prototype seed data. Not real people. Competency IDs are local, not SAQA or QCTO codes."
+  },
+  "candidate": {
+    "id": "cand-1",
+    "name": "Thandi Mokoena",
+    "headline": "Junior IT support candidate, Cape Town",
+    "summary": "TVET graduate looking for a first support role. Builds evidence from college projects and a weekend repair job.",
+    "consentGranted": true,
+    "consentAt": "2026-11-02T09:00:00.000Z"
+  },
+  "organisations": [
+    { "id": "org-1", "name": "Cape Flats Community College", "kind": "Institution", "verified": true },
+    { "id": "org-2", "name": "Harbour Bay Logistics", "kind": "Employer", "verified": true }
+  ],
+  "assessors": [
+    {
+      "id": "asm-1",
+      "name": "Peter Ndlovu",
+      "organisations": ["org-1"],
+      "conflictsOfInterest": [],
+      "trainedAt": "2026-10-01"
+    }
+  ],
+  "competencies": [
+    {
+      "id": "C-IT-01",
+      "name": "Hardware setup and fault finding",
+      "description": "Sets up and diagnoses desktop and laptop hardware faults.",
+      "behaviours": [
+        "Identifies a faulty part by testing, not by guessing",
+        "Replaces a part without damaging others",
+        "Checks that the machine works after the repair"
+      ],
+      "evidenceTypes": ["Work sample", "Photo record", "Assessor observation"],
+      "proficiencyLevels": {
+        "1": "Follows a given checklist with help",
+        "2": "Finds common faults alone",
+        "3": "Finds unusual faults and explains the cause"
+      },
+      "version": 1
+    },
+    {
+      "id": "C-IT-02",
+      "name": "Operating system installation and setup",
+      "description": "Installs and configures a desktop operating system.",
+      "behaviours": [
+        "Prepares install media",
+        "Installs the system and drivers",
+        "Configures users, updates and basic settings"
+      ],
+      "evidenceTypes": ["Work sample", "Screenshot set", "Assessor observation"],
+      "proficiencyLevels": {
+        "1": "Installs with step-by-step help",
+        "2": "Installs and configures alone",
+        "3": "Automates or standardises the setup"
+      },
+      "version": 1
+    },
+    {
+      "id": "C-IT-03",
+      "name": "Network connectivity basics",
+      "description": "Finds and fixes simple wired and wireless network problems.",
+      "behaviours": [
+        "Checks cable, adapter and address settings",
+        "Tests a connection and reads the result",
+        "Escalates with useful detail when stuck"
+      ],
+      "evidenceTypes": ["Work sample", "Test log", "Assessor observation"],
+      "proficiencyLevels": {
+        "1": "Checks the basics on a checklist",
+        "2": "Finds and fixes common faults alone",
+        "3": "Diagnoses faults from packet or log detail"
+      },
+      "version": 1
+    },
+    {
+      "id": "C-IT-04",
+      "name": "Ticket logging and follow-up",
+      "description": "Records incidents clearly and keeps them moving.",
+      "behaviours": [
+        "Writes a clear problem statement",
+        "Records the steps taken",
+        "Updates the ticket until it closes"
+      ],
+      "evidenceTypes": ["Ticket export", "Work sample"],
+      "proficiencyLevels": {
+        "1": "Logs a ticket with a template",
+        "2": "Logs and updates tickets alone",
+        "3": "Spots repeat faults and raises them"
+      },
+      "version": 1
+    },
+    {
+      "id": "C-IT-05",
+      "name": "User communication and support etiquette",
+      "description": "Explains problems and fixes to non-technical people.",
+      "behaviours": [
+        "Uses plain words, no jargon",
+        "Sets and keeps expectations",
+        "Stays calm with an upset user"
+      ],
+      "evidenceTypes": ["Recording", "Witness statement", "Assessor observation"],
+      "proficiencyLevels": {
+        "1": "Answers questions with help",
+        "2": "Explains a fix clearly alone",
+        "3": "Handles a difficult user and follows up"
+      },
+      "version": 1
+    },
+    {
+      "id": "C-IT-06",
+      "name": "IT security basics",
+      "description": "Applies basic account and phishing safety.",
+      "behaviours": [
+        "Uses strong, separate passwords or a manager",
+        "Spots a phishing message and reports it",
+        "Gives only the access a person needs"
+      ],
+      "evidenceTypes": ["Work sample", "Certificate", "Assessor observation"],
+      "proficiencyLevels": {
+        "1": "Follows a security checklist",
+        "2": "Applies the rules to new cases",
+        "3": "Explains the risk and teaches others"
+      },
+      "version": 1
+    },
+    {
+      "id": "C-IT-07",
+      "name": "Backup and recovery",
+      "description": "Backs up data and restores it when needed.",
+      "behaviours": [
+        "Chooses a sensible backup target",
+        "Runs a backup and checks it",
+        "Restores files and confirms they open"
+      ],
+      "evidenceTypes": ["Test log", "Work sample"],
+      "proficiencyLevels": {
+        "1": "Runs a backup from a guide",
+        "2": "Runs and verifies a backup alone",
+        "3": "Recovers from a real data loss"
+      },
+      "version": 1
+    },
+    {
+      "id": "C-IT-08",
+      "name": "Technical documentation",
+      "description": "Writes steps another person can follow.",
+      "behaviours": [
+        "Writes numbered, testable steps",
+        "Names screens and buttons as they appear",
+        "Has another person test the steps"
+      ],
+      "evidenceTypes": ["Work sample", "Link to published page"],
+      "proficiencyLevels": {
+        "1": "Writes notes for own use",
+        "2": "Writes steps another person can follow",
+        "3": "Keeps a shared guide up to date"
+      },
+      "version": 1
+    }
+  ],
+  "rubric": {
+    "id": "R-SUPPORT-01",
+    "name": "Junior support evidence rubric",
+    "criteria": [
+      { "id": "c1", "label": "Correct and safe procedure" },
+      { "id": "c2", "label": "Explains the reason for each step" },
+      { "id": "c3", "label": "Shows the result or output" },
+      { "id": "c4", "label": "Reflects on what to do differently" }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "ev-1",
+      "candidateId": "cand-1",
+      "title": "Laptop strip-down and fan replacement, with photos",
+      "type": "Photo record",
+      "link": "https://example.org/portfolio/laptop-fan",
+      "competencyIds": ["C-IT-01"],
+      "proficiency": 2,
+      "trust": "assessed",
+      "createdAt": "2026-11-18T10:00:00.000Z",
+      "expiresAt": null,
+      "aiUseDeclaration": "No AI used to make this work.",
+      "assessments": [
+        {
+          "id": "asmt-1",
+          "assessorId": "asm-1",
+          "rubricId": "R-SUPPORT-01",
+          "scores": { "c1": 4, "c2": 3, "c3": 4, "c4": 2 },
+          "level": 2,
+          "mean": 3.25,
+          "feedback": "Clear photos and a safe procedure. Add the reason for testing before and after.",
+          "at": "2026-11-25T08:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ev-2",
+      "title": "Network fault test log from college lab",
+      "type": "Test log",
+      "candidateId": "cand-1",
+      "link": "https://example.org/portfolio/network-log",
+      "competencyIds": ["C-IT-03", "C-IT-04"],
+      "proficiency": 2,
+      "trust": "supported",
+      "createdAt": "2026-12-01T14:10:00.000Z",
+      "expiresAt": null,
+      "aiUseDeclaration": "AI used for spelling only.",
+      "assessments": []
+    },
+    {
+      "id": "ev-3",
+      "title": "Ubuntu install on two refurbished laptops",
+      "type": "Work sample",
+      "link": "",
+      "competencyIds": ["C-IT-02"],
+      "proficiency": 2,
+      "trust": "assessed",
+      "createdAt": "2026-06-20T09:00:00.000Z",
+      "expiresAt": null,
+      "aiUseDeclaration": "No AI used.",
+      "assessments": [
+        {
+          "id": "asmt-2",
+          "assessorId": "asm-1",
+          "rubricId": "R-SUPPORT-01",
+          "scores": { "c1": 3, "c2": 2, "c3": 3, "c4": 3 },
+          "level": 2,
+          "feedback": "Installs work. Write down the driver steps you used.",
+          "at": "2026-07-02T11:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "ev-4",
+      "title": "CompTIA A+ certificate",
+      "type": "Certificate",
+      "link": "https://example.org/portfolio/aplus",
+      "competencyIds": ["C-IT-01", "C-IT-06"],
+      "proficiency": 1,
+      "trust": "confirmed",
+      "createdAt": "2024-05-01T00:00:00.000Z",
+      "expiresAt": "2026-10-01T00:00:00.000Z",
+      "aiUseDeclaration": "No AI used.",
+      "assessments": []
+    },
+    {
+      "id": "ev-5",
+      "title": "Short guide: reset a user password in the lab",
+      "type": "Link to published page",
+      "link": "https://example.org/portfolio/password-guide",
+      "competencyIds": ["C-IT-08"],
+      "proficiency": 2,
+      "trust": "claimed",
+      "createdAt": "2026-12-10T16:00:00.000Z",
+      "expiresAt": null,
+      "aiUseDeclaration": "No AI used.",
+      "assessments": []
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "organisationId": "org-2",
+      "title": "Junior IT Support Technician",
+      "location": "Cape Town",
+      "description": "Entry-level desktop support. Answer tickets, set up laptops, fix network problems and keep users working.",
+      "status": "open"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "req-1",
+      "jobId": "job-1",
+      "competencyId": "C-IT-01",
+      "label": "Can set up and diagnose laptops and desktops",
+      "essential": true,
+      "requiredLevel": 2,
+      "mappingConfidence": "high",
+      "confirmedBy": "Recruiter"
+    },
+    {
+      "id": "req-2",
+      "jobId": "job-1",
+      "competencyId": "C-IT-02",
+      "label": "Can install and configure Windows or Linux",
+      "essential": true,
+      "requiredLevel": 2,
+      "mappingConfidence": "high",
+      "confirmedBy": "Recruiter"
+    },
+    {
+      "id": "req-3",
+      "jobId": "job-1",
+      "competencyId": "C-IT-03",
+      "label": "Can find simple network faults",
+      "essential": true,
+      "requiredLevel": 2,
+      "mappingConfidence": "medium",
+      "confirmedBy": "Recruiter"
+    },
+    {
+      "id": "req-4",
+      "jobId": "job-1",
+      "competencyId": "C-IT-04",
+      "label": "Keeps tickets logged and up to date",
+      "essential": true,
+      "requiredLevel": 2,
+      "mappingConfidence": "medium",
+      "confirmedBy": "Recruiter"
+    },
+    {
+      "id": "req-5",
+      "jobId": "job-1",
+      "competencyId": "C-IT-05",
+      "label": "Explains fixes to non-technical users",
+      "essential": false,
+      "requiredLevel": 2,
+      "mappingConfidence": "medium",
+      "confirmedBy": "Recruiter"
+    },
+    {
+      "id": "req-6",
+      "jobId": "job-1",
+      "competencyId": "C-IT-08",
+      "label": "Writes steps other people can follow",
+      "essential": false,
+      "requiredLevel": 2,
+      "mappingConfidence": "low",
+      "confirmedBy": "Not yet confirmed"
+    }
+  ],
+  "applications": [],
+  "audit": [
+    {
+      "id": "aud-1",
+      "at": "2026-11-02T09:00:00.000Z",
+      "actor": "Thandi Mokoena",
+      "action": "consent.granted",
+      "detail": "Candidate agreed to process her evidence for job matching."
+    }
+  ]
+}
